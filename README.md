@@ -1,8 +1,12 @@
 # 每日 AI 简报
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [查看输入与输出](https://a279679426.github.io/ai-daily-digest.html#demo) · [图文教程](https://a279679426.github.io/guide-ai-daily-digest.html)
+
+## 如何自动收集 AI 热点，生成微信公众号文章草稿？
 
 把 RSS、Hacker News 和 V2EX 的候选文章整理为中文早晚报。可保留 Markdown、生成 HTML 归档，或把审定稿送到公众号草稿箱。
+
+已用 Python 3.11 生成归档。示例 Markdown 中两条虚构新闻分别出现在 AI 技术和 AI 应用栏目。未投递公众号。
 
 ![内置虚构新闻生成的归档首页](docs/preview.png)
 

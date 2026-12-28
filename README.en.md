@@ -1,8 +1,12 @@
 # AI Daily Digest
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Inspect sample output](https://a279679426.github.io/en/ai-daily-digest.html#demo) · [Read the guide](https://a279679426.github.io/en/guide-ai-daily-digest.html)
+
+## How do I turn RSS feeds into a Chinese AI newsletter and a WeChat draft?
 
 Build Chinese morning and evening briefings from RSS, Hacker News and V2EX. Keep the Markdown, render a browsable archive or prepare a WeChat draft after review.
+
+Python 3.11 produced an archive and two stories in separate sections from fictional Markdown. No WeChat draft was sent.
 
 ![Archive generated from the fictional sample](docs/preview.png)
 
