@@ -1,0 +1,99 @@
+{
+  "llm": {
+    "model": "replace-with-model-id",
+    "max_tokens": 12000,
+    "temperature": 0.5,
+    "top_p": 0.8,
+    "top_k": 40,
+    "base_url": "https://example.invalid/v1",
+    "timeout_seconds": 180,
+    "retries": 3
+  },
+  "output": {
+    "output_dir": "digests",
+    "timezone": "Asia/Shanghai",
+    "days_in_index": 20
+  },
+  "sources": {
+    "v2ex": {
+      "url": "https://www.v2ex.com/api/topics/hot.json",
+      "limit": 20
+    },
+    "hackernews": {
+      "topstories_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "item_url": "https://hacker-news.firebaseio.com/v0/item/{id}.json",
+      "limit": 20
+    },
+    "rss": {
+      "limit_total": 120,
+      "limit_per_feed": 10,
+      "feeds": [
+        {
+          "id": "36kr",
+          "name": "36氪",
+          "url": "https://www.36kr.com/feed",
+          "category": "hotspot"
+        },
+        {
+          "id": "huxiu",
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/rss/0.xml",
+          "category": "hotspot"
+        },
+        {
+          "id": "solidot",
+          "name": "Solidot",
+          "url": "https://www.solidot.org/index.rss",
+          "category": "hotspot"
+        },
+        {
+          "id": "infoq",
+          "name": "InfoQ",
+          "url": "https://www.infoq.cn/feed",
+          "category": "ai"
+        },
+        {
+          "id": "oschina",
+          "name": "开源中国",
+          "url": "https://www.oschina.net/news/rss",
+          "category": "ai"
+        },
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/feed.xml",
+          "category": "ai"
+        },
+        {
+          "id": "mit-tr",
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/feed/",
+          "category": "ai"
+        },
+        {
+          "id": "sspai",
+          "name": "少数派",
+          "url": "https://sspai.com/feed",
+          "category": "media"
+        },
+        {
+          "id": "techcrunch",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/feed/",
+          "category": "media"
+        },
+        {
+          "id": "theverge",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/rss/index.xml",
+          "category": "media"
+        }
+      ]
+    }
+  },
+  "digest": {
+    "language": "zh-CN",
+    "title_prefix": "每日热点简报",
+    "max_items_per_section": 2
+  }
+}
